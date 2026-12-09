@@ -70,6 +70,7 @@ Artificial-Intelligence-Course-Teaching-Assistant/
 │
 ├── Exams-Archive/
 │   ├── Berkeley-Exams/
+|   ├── Quizzes/
 │   ├── Midterm/
 │   └── Final/
 │
@@ -114,6 +115,7 @@ This section provides a collection of examination materials for additional pract
 It is divided into three directories:
 
 - **Berkeley Exams (`/Berkeley-Exams`):** A collection of Artificial Intelligence midterm and final exams from the University of California, Berkeley, along with available solutions. These materials provide additional opportunities to practice problem-solving and reinforce key concepts covered in the course.
+- **Quizzes (`/Quizzes`):** A collection of in-class quizzes administered throughout the course, providing students with additional opportunities to review key concepts, assess their understanding, and reinforce their knowledge of the course topics.
 - **Midterm (`/Midterm`):** Previous midterm examination questions from the course, provided to help students become familiar with the instructor's examination style and question patterns.
 - **Final (`/Final`):** Previous final examination questions from the course for additional review and preparation.
 
